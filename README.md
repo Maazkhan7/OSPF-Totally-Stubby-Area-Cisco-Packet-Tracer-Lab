@@ -81,7 +81,7 @@ The magic is a single keyword on the **ABR only**: `area 1 stub no-summary`.
         192.1.65.0/24 | 192.1.66.0/24 | 192.1.67.0/24 | 192.1.68.0/24
 ```
 
-> 📷 *Add your topology screenshot:* `![Topology](images/Totally_Ospf_stub_area.png)`
+![Topology](images/topology.png)
 > 🟠 Orange outline = **Area 1** &nbsp;|&nbsp; 🔵 Blue outline = **Area 0**
 
 ---
@@ -427,6 +427,30 @@ show ip route ospf               ! OSPF routes only
 - [ ] Add **OSPF authentication** (MD5) between R1 and R2
 - [ ] Automate configuration with **Python (Netmiko)** or **Ansible**
 - [ ] Rebuild in **GNS3 / EVE-NG** with real IOS images
+
+---
+
+## 📸 Screenshots
+
+**R1 IP route OSPF neighbor**
+
+![R1 IP route OSPF neighbor](images/01-r1-ip-route-ospf-neighbor.png)
+
+**R1 configuration**
+
+![R1 configuration](images/02-r1-configuration.png)
+
+**R2 configuration**
+
+![R2 configuration](images/03-r2-configuration.png)
+
+**R1 IP route OSPF neighbor**
+
+![R1 IP route OSPF neighbor](images/04-r1-ip-route-ospf-neighbor.png)
+
+**R2 OSPF process**
+
+![R2 OSPF process](images/05-r2-ospf-process.png)
 
 ---
 
